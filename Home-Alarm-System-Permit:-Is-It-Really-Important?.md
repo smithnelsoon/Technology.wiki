@@ -12,3 +12,5 @@ In a lot of countries, the government follows “no permit, no response” proce
 Here, you are required to pay the yearly charges, if there is any. While in some states, the government allows permits at no cost, others ask for payment and yearly renewals.
 
 Once you are done with the registration process, you need to collect a permit number and security code that is used to validate the alarms. Also, it is important to accept the terms and conditions of it which is important here. Usually, the government gives you some free phony alarms every year, but then the fines knock down.
+
+What is more, you could pay from twenty-five to five-hundred dollars or even more for a bogus alarm call. Let’s take an instance of San Francisco; this country doesn’t fiddle with bogus alarms. Apart from this, they also ask for a non-registered alarm fine despite the fake alarm penalty. Also, in case, the alarm location of your reliable alarm systems in Chicago is registered, then you don’t have to pay any fine for the first alarm in the initial year. And here the second alarm fine is around one 
