@@ -12,5 +12,3 @@ In a lot of countries, the government follows “no permit, no response” proce
 Here, you are required to pay the yearly charges, if there is any. While in some states, the government allows permits at no cost, others ask for payment and yearly renewals.
 
 Once you are done with the registration process, you need to collect a permit number and security code that is used to validate the alarms. Also, it is important to accept the terms and conditions of it which is important here. Usually, the government gives you some free phony alarms every year, but then the fines knock down.
-
-What is more, you could pay f
